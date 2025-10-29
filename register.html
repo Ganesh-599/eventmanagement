@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Management System - Register</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="admin.html">Admin</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="register">
+            <h1>Event Registration</h1>
+            <form action="payment.html" method="get">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone" required>
+
+                <label for="event">Select Event:</label>
+                <select id="event" name="event" required>
+                    <option value="">Choose an event</option>
+                    <option value="hackathon">Tech Conference 2025</option>
+                    <option value="music-festival">Music Festival</option>
+                    <option value="business-workshop">Business Workshop</option>
+                    <option value="art-exhibition">Art Exhibition</option>
+                    <option value="sports-tournament">Sports Tournament</option>
+                    <option value="cooking-class">Cooking Class</option>
+                </select>
+
+                <button type="submit" class="btn">Register & Pay</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Event Management System. All rights reserved.</p>
+    </footer>
+</body>
+</html>

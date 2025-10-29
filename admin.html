@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Management System - Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="admin.html">Admin</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="admin-login" class="admin-login">
+            <h1>Admin Login</h1>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" required>
+                </div>
+                <button type="submit" class="btn">Login</button>
+            </form>
+            <div id="login-error" class="error-message" style="display: none;"></div>
+        </section>
+
+        <section id="admin-dashboard" class="admin-dashboard" style="display: none;">
+            <h1>Admin Dashboard</h1>
+
+            <div class="add-event-form">
+                <h2>Add New Event</h2>
+                <form id="add-event-form">
+                    <div class="form-group">
+                        <label for="event-name">Event Name</label>
+                        <input type="text" id="event-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="event-date">Date</label>
+                        <input type="date" id="event-date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="event-venue">Venue</label>
+                        <input type="text" id="event-venue" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="event-image">Image URL</label>
+                        <input type="url" id="event-image" required>
+                    </div>
+                    <button type="submit" class="btn">Add Event</button>
+                </form>
+            </div>
+
+            <div class="events-list">
+                <h2>Manage Events</h2>
+                <div id="events-container"></div>
+            </div>
+
+            <button id="logout-btn" class="btn btn-outline">Logout</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Event Management System. All rights reserved.</p>
+
+    </footer>
+</body>
+</html>
